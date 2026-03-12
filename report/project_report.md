@@ -10,6 +10,24 @@ This project focuses on developing a machine learning model that predicts crop y
 
 ---
 
+## About the Company – UCT (UniConverge Technologies) and The IoT Academy
+
+UCT (UniConverge Technologies Pvt. Ltd.) is a technology-driven company focused on developing solutions in emerging fields such as Artificial Intelligence, Internet of Things (IoT), Data Analytics, Machine Learning, and Industrial Automation. The company works on innovative Industry 4.0 technologies including predictive maintenance systems, smart automation, cloud computing solutions, and data-driven applications for various industries. ([www.slideshare.net][1])
+
+Under UCT, **The IoT Academy** operates as an educational and training platform that provides professional training programs, certification courses, and internship opportunities in advanced technologies such as Data Science, Machine Learning, Artificial Intelligence, Python Programming, Embedded Systems, and Industrial IoT. The institute is headquartered in Sector 62, Noida, India and was established in 2017 with the aim of bridging the gap between academic knowledge and industry requirements. ([Collegedunia][2])
+
+The IoT Academy offers both online and offline learning programs for students, working professionals, and technology enthusiasts. These programs focus on practical learning through real-world projects, industrial exposure, and mentorship from industry experts. The organization also provides placement assistance, resume building sessions, and mock interviews to help learners secure jobs in the technology industry. ([theiotacademy][3])
+
+Through its training programs and internships, UCT and The IoT Academy aim to develop skilled professionals who can contribute to emerging technological domains such as artificial intelligence, machine learning, IoT systems, and smart automation. These initiatives provide students with hands-on experience in solving real-world problems using modern data science and machine learning techniques.
+
+This project on **Agriculture Crop Production Prediction using Machine Learning** was undertaken as part of the internship program provided by UCT through The IoT Academy, enabling students to apply machine learning concepts to real-world datasets and gain practical experience in data-driven problem solving.
+
+[1]: https://www.slideshare.net/slideshow/the-iot-academylpwanlora/232662086?utm_source=chatgpt.com "The iot academy_lpwan_lora | PDF"
+[2]: https://collegedunia.com/institute/10234-the-iot-academy-noida?utm_source=chatgpt.com "The IoT Academy Noida: Reviews, Address, Fees, Courses"
+[3]: https://www.theiotacademy.co/our-placements?utm_source=chatgpt.com "Job Placement After Certification Courses"
+
+---
+
 ### 2. Problem Statement
 
 The goal of this project is to build a machine learning model that can predict **crop yield (Quintal per Hectare)** based on various agricultural factors such as:
